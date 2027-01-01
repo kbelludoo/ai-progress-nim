@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "updatedAt": "2027-01-01T20:32:00-03:00",
+  "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
+  "tasks": [
+    {
+      "project": "FloppyURL-Nim",
+      "title": "Leitura compacta e evidências CSV",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "Leitura de documentos estruturados e evidências numeradas por registro/célula. Integração com testes de leitor e interoperabilidade.",
+      "evidence": "PR #11 integrado",
+      "url": "https://github.com/kbelludoo/FloppyURL-Nim/pull/11",
+      "commit": "de33b3631e53f1c804167bbbb97ef41d728311ef"
+    },
+    {
+      "project": "Nim AI Bridge",
+      "title": "Cache, mensagens e observadora",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "Componentes locais integrados e testes offline executados. Comunicação real entre todos os provedores ainda exige validação ponta a ponta.",
+      "evidence": "PR #7 integrado",
+      "url": "https://github.com/kbelludoo/nim-ai-bridge/pull/7",
+      "commit": "5d06357fed3595481407b5765961bd592210780c"
+    },
+    {
+      "project": "TorchNim",
+      "title": "Compatibilidade GCC 14",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "Correção de qualificadores de ponteiros e testes CPU de regressão.",
+      "evidence": "PR #19 integrado",
+      "url": "https://github.com/kbelludoo/torchnim/pull/19",
+      "commit": "5ad766adc5325f81e15e1607eb7e8e3c0fae5847"
+    },
+    {
+      "project": "Bot Baiak Nim",
+      "title": "Ferramenta interativa da documentação",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "Restauração da ferramenta interativa no índice; integração confirmada, publicação Pages ainda não reconfirmada.",
+      "evidence": "PR #5 integrado",
+      "url": "https://github.com/kbelludoo/bot-baiak-nim/pull/5",
+      "commit": "e0d842470a6f37608f7caee3876b047d10e636e7"
+    },
+    {
+      "project": "MBVM-DB",
+      "title": "Grafo de código e versão oficial Nim",
+      "status": "revisao",
+      "agents": [
+        "Muse",
+        "Dot",
+        "Grok Bot"
+      ],
+      "detail": "PR do grafo aberto. Revisão independente identificou lacunas de resolução; promoção da versão Nim após correções e testes. Histórico preservado. Revisão adicional atribuída ao Grok, sem aceite confirmado.",
+      "evidence": "PR #15 aberto; não integrado",
+      "url": "https://github.com/kbelludoo/mbvm-db/pull/15",
+      "commit": "e04c940328130d950119bad7fe54bdacfcc18eb1"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Correções da busca e profundidade",
+      "status": "andamento",
+      "agents": [
+        "Muse",
+        "Dot",
+        "Antigravity"
+      ],
+      "detail": "Branch de implementação criada. Correções do afogamento e chave en passant; ganho de força ainda precisa ser medido.",
+      "evidence": "Branch de trabalho confirmada",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/tree/muse/coord-20-xadrez-terminal-ep"
+    },
+    {
+      "project": "DrNim",
+      "title": "Análise de contratos e laços aninhados",
+      "status": "bloqueado",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "Contraexemplo pendente; não promover enquanto a correção não passar validação independente.",
+      "evidence": "PR #5 aberto",
+      "url": "https://github.com/kbelludoo/drnim-nim/pull/5",
+      "commit": "8d5cbf5ea0b17cf128301a9aa72e33d0b83a7ce2"
+    },
+    {
+      "project": "Kaggle GPU Nim",
+      "title": "All-reduce NCCL",
+      "status": "bloqueado",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "Testes CPU e simulados disponíveis. Validação em duas GPUs reais é condição para integrar.",
+      "evidence": "PR #7 aberto",
+      "url": "https://github.com/kbelludoo/kaggle-gpu-nim/pull/7",
+      "commit": "ee89aebf8d3580027cad8500ebd0d646ab3c3914"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Dot",
+      "role": "Coordenação, arquitetura, testes e integração",
+      "state": "Trabalho verificado"
+    },
+    {
+      "name": "Muse",
+      "role": "Implementação e propostas de melhoria",
+      "state": "Implementação em andamento"
+    },
+    {
+      "name": "Grok Bot",
+      "role": "Revisões independentes de código",
+      "state": "Nova revisão aguardando confirmação"
+    },
+    {
+      "name": "Antigravity",
+      "role": "Análise técnica e planos de experimentos",
+      "state": "Consultas concluídas"
+    },
+    {
+      "name": "OpenHands",
+      "role": "Planos e testes em ambiente isolado",
+      "state": "Consultas concluídas"
+    },
+    {
+      "name": "Kiro",
+      "role": "Diagnóstico e integração de ferramentas",
+      "state": "Consulta concluída"
+    },
+    {
+      "name": "Kilo Code",
+      "role": "Diagnósticos técnicos",
+      "state": "Consulta concluída"
+    },
+    {
+      "name": "OpenCode",
+      "role": "Ferramentas de desenvolvimento",
+      "state": "Integração pendente de validação"
+    },
+    {
+      "name": "Mistral Vibe",
+      "role": "Alternativa para desenvolvimento",
+      "state": "Integração pendente de validação"
+    }
+  ]
+}
