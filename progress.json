@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T20:32:00-03:00",
+  "updatedAt": "2027-01-01T20:42:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -63,7 +63,7 @@
         "Dot",
         "Grok Bot"
       ],
-      "detail": "PR do grafo aberto. Revisão independente identificou lacunas de resolução; promoção da versão Nim após correções e testes. Histórico preservado. Revisão adicional atribuída ao Grok, sem aceite confirmado.",
+      "detail": "PR do grafo aberto. Correções de resolução solicitadas; promoção da versão Nim condicionada a testes independentes. Histórico preservado. Revisão adicional atribuída ao Grok, sem aceite confirmado.",
       "evidence": "PR #15 aberto; não integrado",
       "url": "https://github.com/kbelludoo/mbvm-db/pull/15",
       "commit": "e04c940328130d950119bad7fe54bdacfcc18eb1"
@@ -71,15 +71,16 @@
     {
       "project": "Xadrez ternário",
       "title": "Correções da busca e profundidade",
-      "status": "andamento",
+      "status": "revisao",
       "agents": [
         "Muse",
         "Dot",
         "Antigravity"
       ],
-      "detail": "Branch de implementação criada. Correções do afogamento e chave en passant; ganho de força ainda precisa ser medido.",
-      "evidence": "Branch de trabalho confirmada",
-      "url": "https://github.com/kbelludoo/bot-lichess-nim/tree/muse/coord-20-xadrez-terminal-ep"
+      "detail": "PR aberto para correções da busca e cache. 26 verificações em debug e release passaram; 5.824 posições com paridade de existência de lances legais. Revisão adicional necessária antes de integrar; força ainda não medida.",
+      "evidence": "PR #4 aberto; revisão em andamento",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/4",
+      "commit": "0703748769156c97fe390f80fed447acfc332164"
     },
     {
       "project": "DrNim",
@@ -117,7 +118,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "Implementação em andamento"
+      "state": "PR de xadrez entregue; correção MBVM solicitada"
     },
     {
       "name": "Grok Bot",
