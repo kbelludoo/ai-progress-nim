@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T20:42:00-03:00",
+  "updatedAt": "2027-01-01T20:53:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -63,10 +63,10 @@
         "Dot",
         "Grok Bot"
       ],
-      "detail": "PR do grafo aberto. Correções de resolução solicitadas; promoção da versão Nim condicionada a testes independentes. Histórico preservado. Revisão adicional atribuída ao Grok, sem aceite confirmado.",
-      "evidence": "PR #15 aberto; não integrado",
+      "detail": "Nova revisão: 40 de 42 testes independentes passaram (debug e release). Regressão de consulta a corrigir; promoção da versão Nim aguarda validação completa. Histórico preservado.",
+      "evidence": "PR #15 atualizado; não integrado",
       "url": "https://github.com/kbelludoo/mbvm-db/pull/15",
-      "commit": "e04c940328130d950119bad7fe54bdacfcc18eb1"
+      "commit": "1f74e2dd436dfe5d146f634dba4a1b4b4553744e"
     },
     {
       "project": "Xadrez ternário",
@@ -118,7 +118,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "PR de xadrez entregue; correção MBVM solicitada"
+      "state": "Correção MBVM entregue; ajuste do xadrez solicitado"
     },
     {
       "name": "Grok Bot",
