@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T16:24:00Z",
+  "updatedAt": "2027-01-02T16:29:00Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -479,6 +479,19 @@
       "evidence": "PR #7 integrado",
       "url": "https://github.com/kbelludoo/simulador-tft-nim/pull/7",
       "commit": "4b546e16c5850c0b825eeaa251082018e0eb048b"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Adaptador de valor/política por partida e posição",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "84 partidas sintéticas, 436 posições, 25 EP legais, seis partições com paridade exata do scanner. CP/mate, EP, split e máscara legal validados. Sem corpus real ou treino.",
+      "evidence": "PR #15 integrado como laboratório",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/15",
+      "commit": "5298754e0bda17e504ad3c571a53e1ace3a1a109"
     }
   ],
   "agents": [
@@ -490,7 +503,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "Xadrez: laboratório de treino entregue e revisado"
+      "state": "Xadrez: adaptador revisado; preparação de dados em andamento"
     },
     {
       "name": "Grok Bot",
