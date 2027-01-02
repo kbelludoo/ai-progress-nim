@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T16:29:00Z",
+  "updatedAt": "2027-01-02T16:37:00Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -492,6 +492,18 @@
       "evidence": "PR #15 integrado como laboratório",
       "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/15",
       "commit": "5298754e0bda17e504ad3c571a53e1ace3a1a109"
+    },
+    {
+      "project": "DrNim",
+      "title": "Namespaces SMT sem colisões reproduzidas",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "807/807 debug e release em Nim 2.4.4 com Z3 real; três divisões inválidas agora refutadas; contagens de 27 exemplos preservadas. Sem garantia universal de correção.",
+      "evidence": "PR #17 integrado",
+      "url": "https://github.com/kbelludoo/drnim-nim/pull/17",
+      "commit": "c8b4f921f006f6e39306aa4f6e2968319ed8ae17"
     }
   ],
   "agents": [
