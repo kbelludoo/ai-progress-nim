@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T16:37:00Z",
+  "updatedAt": "2027-01-02T17:20:20.479Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -39,18 +39,6 @@
       "evidence": "PR #15 integrado",
       "url": "https://github.com/kbelludoo/FloppyURL-Nim/pull/15",
       "commit": "55c7794a6515a876c14920a70d111f72c19bfdcc"
-    },
-    {
-      "project": "FloppyURL-Nim",
-      "title": "MCP local de evidências Windows",
-      "status": "revisao",
-      "agents": [
-        "Dot"
-      ],
-      "detail": "105 testes nativos e smoke real do SDK oficial MCP 1.32.2 em Windows: 1 leitura no frio, zero no quente. Ainda sem registro global em clientes de IA.",
-      "evidence": "PR #16 em rascunho",
-      "url": "https://github.com/kbelludoo/FloppyURL-Nim/pull/16",
-      "commit": "fd748fbfa1809fb8f9c6e59b79baaf5ab6444ed4"
     },
     {
       "project": "Nim AI Bridge",
@@ -504,6 +492,80 @@
       "evidence": "PR #17 integrado",
       "url": "https://github.com/kbelludoo/drnim-nim/pull/17",
       "commit": "c8b4f921f006f6e39306aa4f6e2968319ed8ae17"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Gerador de trajetórias legais artificiais",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "4.000 trajetórias; 117.248 posições retidas. En passant independente: 2.322/424/502; meta de validação ainda falta 76. Sem treino ou alegação de força.",
+      "evidence": "PR #16 integrado",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/16",
+      "commit": "868884a1a69f645d4355542ce8fcc6e85503c2be"
+    },
+    {
+      "project": "TFT Overlay Nim",
+      "title": "Reuso de OCR somente para imagem idêntica",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "15 + 168 verificações debug/release e build nativo Windows. Exige captura completa e identidade exata; não usa resultado em cache como nova confirmação. Sem teste em jogo ao vivo.",
+      "evidence": "PR #4 integrado",
+      "url": "https://github.com/kbelludoo/tft-overlay-nim/pull/4",
+      "commit": "b4963f85c62950a180e0e195aa2691d2ef128248"
+    },
+    {
+      "project": "FloppyURL Blood",
+      "title": "Piloto do núcleo de cache",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "638/638 checks em VM e nativo; 637 saídas idênticas. Núcleo puro experimental, não cache implantado; projeto Nim preservado.",
+      "evidence": "PR #1 integrado como piloto",
+      "url": "https://github.com/kbelludoo/floppyurl-blood/pull/1",
+      "commit": "89149faa3b04e6a8ce44f0d900904e31c073845c"
+    },
+    {
+      "project": "MBVM-DB Blood",
+      "title": "Piloto de HDC e CRC",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "8.709 pares exatos de dados sintéticos; 10 grupos Blood e 12 Nim. Não é o banco completo; Nim vence CRC bitwise equivalente.",
+      "evidence": "PR #1 integrado como piloto",
+      "url": "https://github.com/kbelludoo/mbvm-db-blood/pull/1",
+      "commit": "31764c3a9ffb0e7bba66c208a62636bdb4e5ec48"
+    },
+    {
+      "project": "Xadrez Blood",
+      "title": "Motor legal experimental",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "59/59 testes nativos, perft 197.281; VM 58/59 (teto de instruções). Sem bot online, pesos ou busca completa.",
+      "evidence": "PR #1 integrado como piloto",
+      "url": "https://github.com/kbelludoo/bot-lichess-blood/pull/1",
+      "commit": "e803def75867f2f29e8781eb6bc1f8240b760690"
+    },
+    {
+      "project": "TorchNim Blood",
+      "title": "Núcleo IA ternária experimental",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "147/155 valores bit-idênticos, 8 até 2 ULP; latência scalar CPU 13,84% menor com mesmo Clang, sem validação GPU ou modelo inteiro.",
+      "evidence": "PR #1 integrado como piloto",
+      "url": "https://github.com/kbelludoo/torchnim-blood/pull/1",
+      "commit": "5f6f8ba7b7d5821e290f4f91da34e00de550c776"
     }
   ],
   "agents": [
@@ -515,7 +577,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "Xadrez: adaptador revisado; preparação de dados em andamento"
+      "state": "Xadrez: gerador artificial verificado; piloto Blood em revisão"
     },
     {
       "name": "Grok Bot",
