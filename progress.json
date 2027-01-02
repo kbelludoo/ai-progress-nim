@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T15:21:00Z",
+  "updatedAt": "2027-01-02T15:58:00Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -417,6 +417,44 @@
       "evidence": "PR #11 integrado como laboratório; segunda reprodução",
       "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/11",
       "commit": "9c6bbc409ab3ff58abc6f9e01048f07e2e5f8949"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Política fatorada com menor armazenamento",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "R16: 149.095 B teóricos versus 2.179.072 B, 93,2% menos armazenamento exclusivo; 184.320 comparações inteiras e 248.272 gradientes. Benchmark isolado, não RAM ou Elo.",
+      "evidence": "PR #12 integrado como laboratório",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/12",
+      "commit": "136bf6ff0d15a0bf396ee92026a5ac5682409c96"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Replay de partidas e deduplicação por conteúdo",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "Scanner limitado: 43 partidas válidas, 1.258 posições retidas. Dados brutos não armazenados; en passant ausente na validação/teste. Sem treinamento real.",
+      "evidence": "PR #13 integrado; resultado documentado no #14",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/13",
+      "commit": "55e0c34187ea9ee1eb92c63a9b464c648e65bd5a"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Treinador sintético e retomada exata",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "Quatro braços, 600 posições sintéticas únicas, checkpoint completo e retomada bit a bit. R16: top1 7%→20%, perda 9,976→4,163. Um seed; sem ganho comprovado em partidas.",
+      "evidence": "PR #14 integrado como laboratório",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/14",
+      "commit": "a640602b93352357d49d10f58dd3a51d255398d2"
     }
   ],
   "agents": [
@@ -428,7 +466,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "Xadrez: benchmark esparso entregue; fatoração em teste"
+      "state": "Xadrez: laboratório de treino entregue e revisado"
     },
     {
       "name": "Grok Bot",
