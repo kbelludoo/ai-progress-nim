@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T01:24:00-03:00",
+  "updatedAt": "2027-01-02T02:19:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -148,7 +148,7 @@
         "Muse",
         "Dot"
       ],
-      "detail": "Contraexemplo pendente; não promover enquanto a correção não passar validação independente.",
+      "detail": "Versão anterior permanece sem merge; a correção posterior foi integrada pelo PR #7.",
       "evidence": "PR #5 aberto",
       "url": "https://github.com/kbelludoo/drnim-nim/pull/5",
       "commit": "8d5cbf5ea0b17cf128301a9aa72e33d0b83a7ce2"
@@ -181,15 +181,28 @@
     {
       "project": "DrNim",
       "title": "Fatias 10–13: contratos e laços",
-      "status": "revisao",
+      "status": "entregue",
       "agents": [
         "Muse",
         "Dot"
       ],
-      "detail": "PR separado aberto a partir da main; revisão independente de soundness e testes com Z3 em andamento. Não integrado.",
-      "evidence": "PR #6 aberto",
-      "url": "https://github.com/kbelludoo/drnim-nim/pull/6",
-      "commit": "9d6e5939d7bde9d931ab38e673f72da8d30a4555"
+      "detail": "432 verificações em debug e release, com Z3 real. Revisão corrigiu os contraexemplos reproduzidos; limitações do subset documentadas.",
+      "evidence": "PR #7 integrado",
+      "url": "https://github.com/kbelludoo/drnim-nim/pull/7",
+      "commit": "58ee301e1b3f9c963bb67499981e02dd0ff744af"
+    },
+    {
+      "project": "DrNim",
+      "title": "Fatia 14: break e continue revisados",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "561 verificações em debug e release e oráculos de execução; correção de saída de laço aninhado. Término do laço não é provado.",
+      "evidence": "PR #9 integrado",
+      "url": "https://github.com/kbelludoo/drnim-nim/pull/9",
+      "commit": "53e0f95f8546f380b5556a5269664fad8c993148"
     }
   ],
   "agents": [
@@ -201,7 +214,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "DrNim fatias 10–13 em revisão"
+      "state": "DrNim fatia 14 entregue e revisada"
     },
     {
       "name": "Grok Bot",
