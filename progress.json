@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T14:21:00Z",
+  "updatedAt": "2027-01-02T15:02:00Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -358,14 +358,52 @@
     {
       "project": "Melhorador de Prompt",
       "title": "Compatibilidade da CLI com Windows",
-      "status": "revisao",
+      "status": "entregue",
       "agents": [
         "Dot"
       ],
-      "detail": "39/39 testes CLI locais em Windows nativo e Linux. CI Windows avançou até uma falha adicional na suíte de otimização; revisão continua, sem merge.",
-      "evidence": "PR #42 aberto",
+      "detail": "Corrigidos UTF-16 e pipes nativos no Windows; fixtures de pesquisa/download isoladas sem acessar rede real. 39/39 testes CLI locais por sistema, teto de 30s preservado e CI Windows/Ubuntu aprovado.",
+      "evidence": "PR #42 integrado; CI aprovado",
       "url": "https://github.com/kbelludoo/melhorador-de-prompt/pull/42",
-      "commit": "947da9c8274a6fe5fb204ae1b2d33b0694e1a595"
+      "commit": "cab23314e2ae75ac1c0666fd09e136dc8b5bafcd"
+    },
+    {
+      "project": "Simulador TFT",
+      "title": "Combate e backtest sem viés de ordem",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "18 regressões debug/release, 3.008 espelhos complementares, oito simulações legadas idênticas; iniciativa, escudos, empates e IDs inválidos corrigidos. Sem treino ou ganho de força alegado.",
+      "evidence": "PR #5 integrado",
+      "url": "https://github.com/kbelludoo/simulador-tft-nim/pull/5",
+      "commit": "0604aaba1e1a02d200a4b9ea80a5da2d5b79cf38"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Auditoria dos rótulos V2 e melhores lances",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "263 limites orientados corretamente, 977 melhores lances legais e 3.992 movimentos de PV válidos; 58 amostras reproduzidas. Coorte pequena, sem treino.",
+      "evidence": "PR #9 integrado como laboratório",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/9",
+      "commit": "8dc911d3ffde88fc3e51174a77a18db88195286d"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Perda censurada e política legal robusta",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "20 testes debug/release, 20.480 IDs de ação bijetivos e 18.762 lances legais em 600 posições sintéticas. Protocolo revisado; próximo teste é custo da política esparsa.",
+      "evidence": "PR #10 integrado como laboratório",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/10",
+      "commit": "552bcbc86471b1864f97980097d4d152d4c30856"
     }
   ],
   "agents": [
@@ -377,7 +415,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "Documentação DrNim entregue; dados do xadrez em correção"
+      "state": "Xadrez: laboratório entregue; benchmark esparso em andamento"
     },
     {
       "name": "Grok Bot",
@@ -407,7 +445,7 @@
     {
       "name": "OpenCode",
       "role": "Ferramentas de desenvolvimento",
-      "state": "Integração pendente de validação"
+      "state": "CLI testada; integração MCP não confirmada"
     },
     {
       "name": "Mistral Vibe",
