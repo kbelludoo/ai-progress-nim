@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T02:19:00-03:00",
+  "updatedAt": "2027-01-02T03:19:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -47,10 +47,10 @@
       "agents": [
         "Dot"
       ],
-      "detail": "105 testes nativos locais aprovados. Integração com cliente real ainda precisa ser demonstrada.",
+      "detail": "105 testes nativos e smoke real do SDK oficial MCP 1.32.2 em Windows: 1 leitura no frio, zero no quente. Ainda sem registro global em clientes de IA.",
       "evidence": "PR #16 em rascunho",
       "url": "https://github.com/kbelludoo/FloppyURL-Nim/pull/16",
-      "commit": "d769490349acaca005da8adbd959953d8c624d72"
+      "commit": "fd748fbfa1809fb8f9c6e59b79baaf5ab6444ed4"
     },
     {
       "project": "Nim AI Bridge",
@@ -203,6 +203,19 @@
       "evidence": "PR #9 integrado",
       "url": "https://github.com/kbelludoo/drnim-nim/pull/9",
       "commit": "53e0f95f8546f380b5556a5269664fad8c993148"
+    },
+    {
+      "project": "DrNim",
+      "title": "Fatia 15: índices e iteração sobre parâmetros",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "653 verificações em debug e release com Z3 real. Revisão corrigiu falsos sucessos de índices não iniciados em zero e iteradores sobrecarregados; casos fora do subconjunto ficam explicitamente não conferidos.",
+      "evidence": "PR #11 integrado",
+      "url": "https://github.com/kbelludoo/drnim-nim/pull/11",
+      "commit": "8eacfbf3f94212367b47adb216619475b4e9169d"
     }
   ],
   "agents": [
@@ -214,7 +227,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "DrNim fatia 14 entregue e revisada"
+      "state": "DrNim fatia 15, primeira parte entregue e revisada"
     },
     {
       "name": "Grok Bot",
