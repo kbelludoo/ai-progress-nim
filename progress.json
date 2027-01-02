@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T04:19:00-03:00",
+  "updatedAt": "2027-01-02T05:19:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -229,6 +229,19 @@
       "evidence": "PR #13 integrado",
       "url": "https://github.com/kbelludoo/drnim-nim/pull/13",
       "commit": "7c3074df4fac1fcb0e5b9ef2377ff62656d1d228"
+    },
+    {
+      "project": "DrNim",
+      "title": "Fatia 16: diagnósticos opt-in",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "767 verificações debug/release com Z3 real; diagnósticos agrupados opcionais. Revisão corrigiu classificação errada; 214 obrigações e saídas de 27 exemplos mantiveram paridade integral com a base.",
+      "evidence": "PR #15 integrado",
+      "url": "https://github.com/kbelludoo/drnim-nim/pull/15",
+      "commit": "d901c4f8ef2124c7d9fba4a100410a4dbd81d633"
     }
   ],
   "agents": [
@@ -240,7 +253,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "DrNim fatia 15b entregue e revisada; diagnósticos em andamento"
+      "state": "DrNim fatia 16 entregue e revisada"
     },
     {
       "name": "Grok Bot",
