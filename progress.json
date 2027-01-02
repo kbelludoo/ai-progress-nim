@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T20:53:00-03:00",
+  "updatedAt": "2027-01-01T21:03:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -70,17 +70,17 @@
     },
     {
       "project": "Xadrez ternário",
-      "title": "Correções da busca e profundidade",
-      "status": "revisao",
+      "title": "Correções da busca e cache — etapa 1",
+      "status": "entregue",
       "agents": [
         "Muse",
         "Dot",
         "Antigravity"
       ],
-      "detail": "PR aberto para correções da busca e cache. 26 verificações em debug e release passaram; 5.824 posições com paridade de existência de lances legais. Revisão adicional necessária antes de integrar; força ainda não medida.",
-      "evidence": "PR #4 aberto; revisão em andamento",
+      "detail": "Etapa 1 integrada: 84 testes (42 por build), 540 verificações de limites de busca e paridade em 5.824 posições. Ganho de força ainda não medido; etapa 2 será separada.",
+      "evidence": "PR #4 integrado",
       "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/4",
-      "commit": "0703748769156c97fe390f80fed447acfc332164"
+      "commit": "acfb71925dace466f8bbdf25b713b6d3cec368d3"
     },
     {
       "project": "DrNim",
@@ -118,7 +118,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "Correção MBVM entregue; ajuste do xadrez solicitado"
+      "state": "Etapa 1 do xadrez entregue e integrada; correções MBVM em andamento"
     },
     {
       "name": "Grok Bot",
