@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T12:24:00Z",
+  "updatedAt": "2027-01-02T13:27:00Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -266,6 +266,43 @@
       "evidence": "PR #22 integrado",
       "url": "https://github.com/kbelludoo/torchnim/pull/22",
       "commit": "4f64f96b524ccc5c820cf7d140917bbb8aec4eef"
+    },
+    {
+      "project": "TorchNim",
+      "title": "Contrato de rank do tensor",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "PR de rank revisado junto à árvore corrente: 107 testes unitários e 6 checks da observadora por perfil debug/release, 153 roundtrips e 5 ranks incompatíveis por perfil. Sem GPU ou alteração de pesos.",
+      "evidence": "PR #21 integrado",
+      "url": "https://github.com/kbelludoo/torchnim/pull/21",
+      "commit": "3145f0889001a0a2d5ae146d5370c157a29bb2ff"
+    },
+    {
+      "project": "FloppyURL-Nim",
+      "title": "Adaptador MCP nativo para cache",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "105 verificações Windows e smoke do SDK oficial MCP: leitura fria 1, quente 0 em novo processo e evidência idêntica. Não comprova registro global nem integração universal.",
+      "evidence": "PR #16 integrado",
+      "url": "https://github.com/kbelludoo/FloppyURL-Nim/pull/16",
+      "commit": "c628419f97e894080242ed6933d2e38f8c94c085"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Laboratório de tokenização semântica",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "768→782 features, 29.400 paridades debug/release e A/B real Stockfish 16 com 1.374 posições sintéticas e 3 sementes; 12 métricas reproduzidas. Sem ganho robusto de qualidade e custo maior: motor e pesos preservados.",
+      "evidence": "PR #6 integrado apenas como laboratório",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/6",
+      "commit": "9ba9b4a50a7409ea9443bbffd64160f162314e01"
     }
   ],
   "agents": [
@@ -277,7 +314,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "DrNim fatia 16 entregue; contrato de rank TorchNim em revisão"
+      "state": "DrNim fatia 16 e contrato de rank TorchNim entregues"
     },
     {
       "name": "Grok Bot",
