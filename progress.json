@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T13:27:00Z",
+  "updatedAt": "2027-01-02T14:21:00Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -303,6 +303,69 @@
       "evidence": "PR #6 integrado apenas como laboratório",
       "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/6",
       "commit": "9ba9b4a50a7409ea9443bbffd64160f162314e01"
+    },
+    {
+      "project": "DrNim",
+      "title": "Documentação dos vereditos e códigos de saída",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "README explica 0 com zero obrigações, 1 por solver ou I/O, 2 por ausência de arquivo, 3 por trechos não conferidos. Sete casos da CLI reproduzidos; código do verificador idêntico.",
+      "evidence": "PR #16 integrado",
+      "url": "https://github.com/kbelludoo/drnim-nim/pull/16",
+      "commit": "c237463b3c24858c6cc39ab98e54b273acdfd8cc"
+    },
+    {
+      "project": "Melhorador de Prompt",
+      "title": "Seleção conservadora de fontes factuais",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "Lote amplo rejeitado por regressões; recorte de 30 linhas preserva fontes legítimas. 199 testes offline aprovados duas vezes e 54 checks adicionais; CI Ubuntu passou, Windows falhou nos mesmos três testes preexistentes.",
+      "evidence": "PR #41 integrado; Windows em revisão",
+      "url": "https://github.com/kbelludoo/melhorador-de-prompt/pull/41",
+      "commit": "fc5679958059cea449884a881380978be9b00236"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Efeito isolado de contexto na decisão de busca",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "19 pares sintéticos e duas ordens reproduzidos em Stockfish16 real. Nota NNUE bruta não mudou em roque e EP neste recorte; melhores lances mudaram em 4/4 EP legais. Sem treino ou promoção.",
+      "evidence": "PR #7 integrado como laboratório",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/7",
+      "commit": "362257b5cbce3a79be548eedc663378c19aaa9de"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Auditor de posições e rótulos de busca",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "977 posições e 927 transições legais verificadas, sem vazamento entre splits. 58 rótulos amostrados reproduzidos, 19 limites com pretas na orientação errada; piloto ainda não serve a treino. Apenas código e relato agregado publicados.",
+      "evidence": "PR #8 integrado como laboratório",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/8",
+      "commit": "e4098ce3c82a817fe92399a7f359516de1b48845"
+    },
+    {
+      "project": "Melhorador de Prompt",
+      "title": "Compatibilidade da CLI com Windows",
+      "status": "revisao",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "39/39 testes CLI locais em Windows nativo e Linux. CI Windows avançou até uma falha adicional na suíte de otimização; revisão continua, sem merge.",
+      "evidence": "PR #42 aberto",
+      "url": "https://github.com/kbelludoo/melhorador-de-prompt/pull/42",
+      "commit": "947da9c8274a6fe5fb204ae1b2d33b0694e1a595"
     }
   ],
   "agents": [
@@ -314,7 +377,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "DrNim fatia 16 e contrato de rank TorchNim entregues"
+      "state": "Documentação DrNim entregue; dados do xadrez em correção"
     },
     {
       "name": "Grok Bot",
