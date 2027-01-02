@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T05:19:00-03:00",
+  "updatedAt": "2027-01-02T05:50:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -242,6 +242,18 @@
       "evidence": "PR #15 integrado",
       "url": "https://github.com/kbelludoo/drnim-nim/pull/15",
       "commit": "d901c4f8ef2124c7d9fba4a100410a4dbd81d633"
+    },
+    {
+      "project": "TorchNim",
+      "title": "Compilação isolada com GCC 14",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "Corrigida a declaração ausente de memcpy. Importação isolada e 25 testes CPU passaram em debug e release; não houve teste GPU nem alegação de ganho de velocidade.",
+      "evidence": "PR #20 integrado",
+      "url": "https://github.com/kbelludoo/torchnim/pull/20",
+      "commit": "1c4466e591ebc377575f02a9734441fdf1034aa4"
     }
   ],
   "agents": [
@@ -253,7 +265,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "DrNim fatia 16 entregue e revisada"
+      "state": "DrNim fatia 16 entregue; contrato de rank TorchNim em revisão"
     },
     {
       "name": "Grok Bot",
