@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T21:22:00-03:00",
+  "updatedAt": "2027-01-02T00:38:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -57,16 +57,15 @@
     {
       "project": "MBVM-DB",
       "title": "Grafo de código e versão oficial Nim",
-      "status": "revisao",
+      "status": "entregue",
       "agents": [
         "Muse",
-        "Dot",
-        "Grok Bot"
+        "Dot"
       ],
-      "detail": "56/56 testes independentes passaram (28 em cada build). O CLI real passou nos cenários positivos; validação adicional de entradas inválidas em correção. Promoção Nim aguarda o gate final.",
-      "evidence": "PR #15 atualizado; não integrado",
-      "url": "https://github.com/kbelludoo/mbvm-db/pull/15",
-      "commit": "edfd477109e861e1d27cee9fbcaa6bc97307e79b"
+      "detail": "Versão Nim promovida à main, histórico Go preservado. 78 testes locais e CI em debug/release aprovados. Índice de código, não substituto para fila transacional.",
+      "evidence": "PR #17 integrado",
+      "url": "https://github.com/kbelludoo/mbvm-db/pull/17",
+      "commit": "89f005103d9fe6ae0d75af12db5fca7aa89188bf"
     },
     {
       "project": "Xadrez ternário",
@@ -81,6 +80,30 @@
       "evidence": "PR #4 integrado",
       "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/4",
       "commit": "acfb71925dace466f8bbdf25b713b6d3cec368d3"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Motor UCI compatível com Windows",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "168 verificações Linux e Windows em debug e release; comprova compatibilidade, não aumento de força.",
+      "evidence": "PR #5 integrado",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/5",
+      "commit": "37a263c459f50d7439a800db63592e8c5f31d8cd"
+    },
+    {
+      "project": "Nim Commander",
+      "title": "Controles nativos de segurança e testes Windows/Linux",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "Módulos de validação de caminhos e testes isolados de operações autenticadas. Não comprova substituição completa do Commander remoto.",
+      "evidence": "PR #3 integrado",
+      "url": "https://github.com/kbelludoo/nim-commander/pull/3",
+      "commit": "f22dd8c91687284303859f2a1bced75e9deecb04"
     },
     {
       "project": "DrNim",
@@ -118,7 +141,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "Gate final do MBVM em correção"
+      "state": "Grafo MBVM entregue e revisado"
     },
     {
       "name": "Grok Bot",
