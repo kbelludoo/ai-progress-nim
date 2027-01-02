@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T00:32:00-03:00",
+  "updatedAt": "2027-01-02T01:24:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -23,10 +23,34 @@
       "agents": [
         "Dot"
       ],
-      "detail": "50 verificações offline: 12 consultas concorrentes executaram o leitor apenas uma vez. Resposta idêntica e origem validada, sem armazenar respostas de modelos. Windows ainda não suportado.",
+      "detail": "50 verificações offline: 12 consultas concorrentes executaram o leitor apenas uma vez. Resposta idêntica e origem validada, sem armazenar respostas de modelos. Linux; suporte Windows entregue em PR separado.",
       "evidence": "PR #14 integrado",
       "url": "https://github.com/kbelludoo/FloppyURL-Nim/pull/14",
       "commit": "79e19ffa888bd6a462af785d070a35e6d559181f"
+    },
+    {
+      "project": "FloppyURL-Nim",
+      "title": "Cache de evidência nativo Windows",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "Executável opt-in nativo Windows, 21 testes e três verificações de ACL/reparse. Não altera configuração global de ferramentas.",
+      "evidence": "PR #15 integrado",
+      "url": "https://github.com/kbelludoo/FloppyURL-Nim/pull/15",
+      "commit": "55c7794a6515a876c14920a70d111f72c19bfdcc"
+    },
+    {
+      "project": "FloppyURL-Nim",
+      "title": "MCP local de evidências Windows",
+      "status": "revisao",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "105 testes nativos locais aprovados. Integração com cliente real ainda precisa ser demonstrada.",
+      "evidence": "PR #16 em rascunho",
+      "url": "https://github.com/kbelludoo/FloppyURL-Nim/pull/16",
+      "commit": "d769490349acaca005da8adbd959953d8c624d72"
     },
     {
       "project": "Nim AI Bridge",
@@ -73,7 +97,7 @@
         "Muse",
         "Dot"
       ],
-      "detail": "Versão Nim promovida à main, histórico Go preservado. 78 testes locais e CI em debug/release aprovados. Índice de código, não substituto para fila transacional.",
+      "detail": "Versão Nim promovida à main, histórico Go preservado. 78 testes locais e CI em debug/release aprovados. Índice de código, não substituto para fila transacional. Página pública Nim publicada e conferida.",
       "evidence": "PR #17 integrado",
       "url": "https://github.com/kbelludoo/mbvm-db/pull/17",
       "commit": "89f005103d9fe6ae0d75af12db5fca7aa89188bf"
@@ -141,6 +165,31 @@
       "evidence": "PR #7 aberto",
       "url": "https://github.com/kbelludoo/kaggle-gpu-nim/pull/7",
       "commit": "ee89aebf8d3580027cad8500ebd0d646ab3c3914"
+    },
+    {
+      "project": "Simulador TFT Nim",
+      "title": "Validação e ordem de atributos do patch",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "Gerador offline passou testes debug/release e 752 comparações de atributos JSON e Nim compilado. Dados e pesos existentes foram preservados.",
+      "evidence": "PR #4 integrado",
+      "url": "https://github.com/kbelludoo/simulador-tft-nim/pull/4",
+      "commit": "10c504904ff2eeca92f76714d741afa118a8609a"
+    },
+    {
+      "project": "DrNim",
+      "title": "Fatias 10–13: contratos e laços",
+      "status": "revisao",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "PR separado aberto a partir da main; revisão independente de soundness e testes com Z3 em andamento. Não integrado.",
+      "evidence": "PR #6 aberto",
+      "url": "https://github.com/kbelludoo/drnim-nim/pull/6",
+      "commit": "9d6e5939d7bde9d931ab38e673f72da8d30a4555"
     }
   ],
   "agents": [
@@ -152,7 +201,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "Grafo MBVM entregue e revisado"
+      "state": "DrNim fatias 10–13 em revisão"
     },
     {
       "name": "Grok Bot",
