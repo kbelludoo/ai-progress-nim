@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T15:58:00Z",
+  "updatedAt": "2027-01-02T16:24:00Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -455,6 +455,30 @@
       "evidence": "PR #14 integrado como laboratório",
       "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/14",
       "commit": "a640602b93352357d49d10f58dd3a51d255398d2"
+    },
+    {
+      "project": "Simulador TFT",
+      "title": "Ranking AUC escalável e MAE sem viés de empate",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "AUC O(N log N), 100 comparações com oráculo e 176.000 observações; testes de CPU, caminho GPU na CPU e backtest reproduzidos no ciclo seguinte. Sem treino ou GPU real.",
+      "evidence": "PR #6 integrado; revisão independente do #7",
+      "url": "https://github.com/kbelludoo/simulador-tft-nim/pull/6",
+      "commit": "4800f614a64741460fff084fbfacfa0dd98cae03"
+    },
+    {
+      "project": "Simulador TFT",
+      "title": "Rejeição de previsões inválidas nas métricas",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "NaN, Inf e dimensões incorretas recusados antes de métrica/checkpoint. 18/18 debug e release; executáveis CPU/GPU/backtest compilados. Sem alterar pesos.",
+      "evidence": "PR #7 integrado",
+      "url": "https://github.com/kbelludoo/simulador-tft-nim/pull/7",
+      "commit": "4b546e16c5850c0b825eeaa251082018e0eb048b"
     }
   ],
   "agents": [
