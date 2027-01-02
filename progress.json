@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T05:50:00-03:00",
+  "updatedAt": "2027-01-02T12:24:00Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -254,6 +254,18 @@
       "evidence": "PR #20 integrado",
       "url": "https://github.com/kbelludoo/torchnim/pull/20",
       "commit": "1c4466e591ebc377575f02a9734441fdf1034aa4"
+    },
+    {
+      "project": "TorchNim",
+      "title": "Validação de dados do treinador de mini IAs",
+      "status": "entregue",
+      "agents": [
+        "Dot"
+      ],
+      "detail": "Duas falhas de índice e três candidatos indevidos reproduzidos. Validação anterior ao treino; 13 testes em cada modo debug, release e danger; relatórios CLI idênticos em três cenários sintéticos. Nenhum peso de produção alterado.",
+      "evidence": "PR #22 integrado",
+      "url": "https://github.com/kbelludoo/torchnim/pull/22",
+      "commit": "4f64f96b524ccc5c820cf7d140917bbb8aec4eef"
     }
   ],
   "agents": [
