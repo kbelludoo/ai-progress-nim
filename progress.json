@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T03:19:00-03:00",
+  "updatedAt": "2027-01-02T04:19:00-03:00",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -216,6 +216,19 @@
       "evidence": "PR #11 integrado",
       "url": "https://github.com/kbelludoo/drnim-nim/pull/11",
       "commit": "8eacfbf3f94212367b47adb216619475b4e9169d"
+    },
+    {
+      "project": "DrNim",
+      "title": "Fatia 15b: literais locais de sequência",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "730 verificações em debug/release com Z3 real. Revisão corrigiu uma falsa prova de comprimento com sobrecarga de len; origem ambígua fica explicitamente não conferida.",
+      "evidence": "PR #13 integrado",
+      "url": "https://github.com/kbelludoo/drnim-nim/pull/13",
+      "commit": "7c3074df4fac1fcb0e5b9ef2377ff62656d1d228"
     }
   ],
   "agents": [
@@ -227,7 +240,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "DrNim fatia 15, primeira parte entregue e revisada"
+      "state": "DrNim fatia 15b entregue e revisada; diagnósticos em andamento"
     },
     {
       "name": "Grok Bot",
