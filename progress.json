@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T15:02:00Z",
+  "updatedAt": "2027-01-02T15:21:00Z",
   "scope": "Projetos públicos selecionados; retrato conferido, não telemetria em tempo real.",
   "tasks": [
     {
@@ -404,6 +404,19 @@
       "evidence": "PR #10 integrado como laboratório",
       "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/10",
       "commit": "552bcbc86471b1864f97980097d4d152d4c30856"
+    },
+    {
+      "project": "Xadrez ternário",
+      "title": "Política esparsa com paridade de logits e gradientes",
+      "status": "entregue",
+      "agents": [
+        "Muse",
+        "Dot"
+      ],
+      "detail": "31 pares release em posição sintética de 40 ações: 64,760→0,116 ms no head int8 isolado, 512x menos linhas, 60.416 atualizações e gradientes exatos. Sem redução de pesos, teste de busca completa, treino ou Elo.",
+      "evidence": "PR #11 integrado como laboratório; segunda reprodução",
+      "url": "https://github.com/kbelludoo/bot-lichess-nim/pull/11",
+      "commit": "9c6bbc409ab3ff58abc6f9e01048f07e2e5f8949"
     }
   ],
   "agents": [
@@ -415,7 +428,7 @@
     {
       "name": "Muse",
       "role": "Implementação e propostas de melhoria",
-      "state": "Xadrez: laboratório entregue; benchmark esparso em andamento"
+      "state": "Xadrez: benchmark esparso entregue; fatoração em teste"
     },
     {
       "name": "Grok Bot",
